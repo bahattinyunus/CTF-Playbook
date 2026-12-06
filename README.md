@@ -119,3 +119,7 @@ Bu rehber yaşayan bir dokümandır. Her yeni öğrenilen teknik, çözülen her
 ---
 
 *Bu playbook, siber güvenlik dünyasındaki kaosu sistematik bir disipline dönüştürmek için oluşturulmuştur.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
